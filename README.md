@@ -4,7 +4,7 @@ Software Quality Engineer with 5+ years across fintech, healthtech and e-commerc
 
 ## What I'm working on
 
-- **[llm-redteam-mini](https://github.com/Hetarth26/llm-redteam-mini)**: Automated LLM red teaming with Promptfoo and findings mapped to OWASP LLM Top 10 categories
+- **[llm-redteam-mini](https://github.com/Hetarth26/llm-redteam-mini)**: automated LLM red teaming with Promptfoo and findings mapped to OWASP LLM Top 10 categories
 - **[llm-agent-evals](https://github.com/Hetarth26/llm-agent-evals)**: component-level and end-to-end evals for a tool-calling agent (router accuracy, trajectory, SQL matching, LLM-as-judge)
 - **[llm-bug-severity-evals](https://github.com/Hetarth26/Langfuse-Project)**: regression tests for an LLM bug-severity classifier across prompt versions
 - **[llmops-evals](https://github.com/Hetarth26/llmops-evals)**: model-graded evals running automatically in CircleCI
