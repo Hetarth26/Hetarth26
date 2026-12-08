@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Hetarth 👋
 
-<!--
-**Hetarth26/Hetarth26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Quality Engineer with 5+ years across fintech, healthtech and e-commerce, now focused on testing AI systems: LLM evaluation, red teaming and agent testing.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[llm-redteam-mini](https://github.com/Hetarth26/llm-redteam-mini)**: automated LLM red teaming against the OWASP LLM Top 10, with a real finding, a verified fix and a CI security gate
+- **[llm-agent-evals](https://github.com/Hetarth26/llm-agent-evals)**: component-level and end-to-end evals for a tool-calling agent (router accuracy, trajectory, SQL matching, LLM-as-judge)
+- **[Langfuse-Project](https://github.com/Hetarth26/Langfuse-Project)**: regression tests for an LLM bug-severity classifier across prompt versions
+- **[llmops-evals](https://github.com/Hetarth26/llmops-evals)**: model-graded evals running automatically in CircleCI
+
+## Toolkit
+
+Playwright · Selenium · Promptfoo · Langfuse · pytest · CircleCI · TestRail · ISTQB certified
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/hetarth-joshi)
