@@ -12,7 +12,7 @@ Software Quality Engineer with 5+ years across fintech, healthtech and e-commerc
 - **[llm-translation-evals](https://github.com/Hetarth26/llm-translation-evals)**: evaluating LLM translation quality with Promptfoo. Compares GPT-4.1, GPT-4.1 mini and Claude, scored by an independent LLM judge and by similarity to reference translations
 
 
-Playwright · Selenium · Promptfoo · Langfuse · pytest · CircleCI · TestRail · ISTQB certified
+Playwright · Selenium · Promptfoo · Langfuse · pytest · GitHub Actions · CircleCI · TestRail · ISTQB certified
 
 ## Get in touch
 
