@@ -2,8 +2,6 @@
 
 Software Quality Engineer with 5+ years across fintech, healthtech and e-commerce, now focused on testing AI systems: LLM evaluation, RAG testing, red teaming and agent testing.
 
-## What I'm working on
-
 ## Projects
 
 - [**northbank-ai-tests**](https://github.com/Hetarth26/northbank-ai-tests): Playwright framework testing an LLM chatbot (UI, API and AI behaviour, CI on GitHub Actions). Found an indirect prompt injection that reproduced 5/5 times; after hardening the prompt, 0/5 (small sample, one attack wording)
