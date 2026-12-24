@@ -1,6 +1,6 @@
 # Hi, I'm Hetarth 👋
 
-Software Quality Engineer with 5+ years across fintech, healthtech and e-commerce, now focused on testing AI systems: LLM evaluation, RAG testing, red teaming and agent testing.
+Software Quality Engineer with 5+ years across fintech, healthtech and e-commerce, now focused on testing AI systems: LLM evaluation, RAG testing, red teaming and agent testing. Open to AI QA and LLM evaluation roles in London.
 
 ## Projects
 
